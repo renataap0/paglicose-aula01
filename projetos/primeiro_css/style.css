@@ -1,0 +1,34 @@
+h1 {
+    color: brown;
+}
+
+.portugues {
+    color: blue;
+}
+
+#espanhol {
+    color: blueviolet;
+}
+
+.display {
+    background-color: aqua;
+    padding: 50px;
+    width: 50%;
+}
+
+.display-blue {
+    background-color: bisque;
+    padding: 50px;
+    width: 50%;
+}
+
+.flex {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+}
+
+.row {
+    background-color: blueviolet;
+    text-align: center;
+}
